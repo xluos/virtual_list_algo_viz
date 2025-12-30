@@ -1,0 +1,5 @@
+{
+  "name": "Virtual List Algo Viz",
+  "description": "An interactive educational visualization of the Virtual Scrolling algorithm, featuring live DOM analysis and AI-powered explanations.",
+  "requestFramePermissions": []
+}
